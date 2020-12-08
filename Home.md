@@ -1,1 +1,1 @@
-Welcome to the cardgame wiki!
+See: https://github.com/henkvancann/cardgame/blob/master/instructions/Docs/Home.md
